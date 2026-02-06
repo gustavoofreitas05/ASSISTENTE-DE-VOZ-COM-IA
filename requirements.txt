@@ -1,0 +1,23 @@
+# Dependências do Assistente de Voz com IA
+# Python 3.8+
+
+# OpenAI API (Whisper + ChatGPT)
+openai>=2.0.0
+
+# Text-to-Speech
+gTTS>=2.3.0
+
+# Gravação de áudio
+PyAudio>=0.2.13
+
+# Processamento de áudio
+pydub>=0.25.1
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Captura de teclado
+keyboard>=0.13.5
+
+# Requests (dependência do gTTS)
+requests>=2.27.0
